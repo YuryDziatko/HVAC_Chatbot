@@ -4,7 +4,7 @@ Gemma 3 1B Test Script
 Test installation and basic functionality
 """
 
-# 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
+
 
 import time
 import torch
