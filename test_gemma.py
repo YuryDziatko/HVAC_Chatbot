@@ -40,7 +40,7 @@ def test_gemma_loading():
         print("Loading model...")
         model = AutoModelForCausalLM.from_pretrained(
             "google/gemma-3-1b-it",
-            torch_dtype=torch.float32,  # Use float32 for CPU
+            dtype=torch.float32,  # Use float32 for CPU
             device_map="cpu"  # Force CPU usage
         )
 
